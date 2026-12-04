@@ -377,6 +377,21 @@ html[data-skin=light] .nv button{color:#8b9475!important;background:transparent!
 html[data-skin=light] .nv button.on{color:#364c26!important;background:rgba(95,125,60,.14)!important;border-radius:14px}
 html[data-skin=light] .moresg button.on,html[data-skin=light] .trk button.on,html[data-skin=light] .dr .tm,html[data-skin=light] .kh button.on{background:#5b7d40;color:#fff;border-color:#5b7d40}
 html[data-skin=light] .dr .tm{color:#fff}
+html[data-skin=deep] .note,html[data-skin=deep] small,html[data-skin=deep] .srow>span,html[data-skin=deep] #t-gift span{color:#d3dcf0!important}
+html[data-skin=deep] .srow>b{color:#e6c878!important}
+html[data-skin=deep]{--bg:#07142b;--card:rgba(255,255,255,.07);--ink:#f3f6fc;--mut:#b9c6e0;--line:rgba(230,200,120,.25)}
+html[data-skin=deep] body{background:radial-gradient(520px 380px at 92% -4%,rgba(201,162,75,.30),transparent 70%),radial-gradient(520px 520px at -10% 55%,rgba(60,100,200,.22),transparent 70%),linear-gradient(180deg,#0e2149,#050d20) fixed!important;color:#f3f6fc}
+html[data-skin=deep] header{background:linear-gradient(180deg,#13306a,#0b1d3a)!important;border-bottom:1px solid rgba(201,162,75,.55)!important;border-radius:0 0 30px 30px;color:#fff}
+html[data-skin=deep] header::before,html[data-skin=deep] header::after{display:none!important}
+html[data-skin=deep] section{background:rgba(255,255,255,.07)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14)!important;border-radius:24px!important;box-shadow:0 8px 24px rgba(0,0,0,.28)!important;color:#f3f6fc}
+html[data-skin=deep] h2{color:#e6c878!important}
+html[data-skin=deep] button{border-color:#c9a24b;color:#e6c878;border-radius:16px}
+html[data-skin=deep] .nv{background:#08142e!important;border-top:1px solid rgba(201,162,75,.5)!important}
+html[data-skin=deep] .nv button{color:#c3cde4!important;background:transparent!important}
+html[data-skin=deep] .nv button.on{color:#0b1d3a!important;background:linear-gradient(135deg,#e6c878,#c9a24b)!important;border-radius:22px;margin:3px}
+html[data-skin=deep] .moresg button.on,html[data-skin=deep] .trk button.on,html[data-skin=deep] .kh button.on{background:#c9a24b;color:#0b1d3a;border-color:#c9a24b}
+html[data-skin=deep] .dr .tm{background:linear-gradient(135deg,#e6c878,#c9a24b);color:#0b1d3a}
+html[data-skin=deep] select{background:#0e2149;color:#f3f6fc}
 html[data-skin=modern]{--h050f24:#0c0a14;--h06112a:#100d1b;--h07142b:#120f1f;--h0a1d42:#1c1730;--h0b1d3a:#1a1530;--h0d2550:#251e42;--h0e2347:#221b3c;--h10294f:#2a2248;--h13305c:#302853;--h16356b:#3a3163;--h24407a:#4a3f7a;--h33445f:#4b4560;--h5a6a85:#9a93b5;--ha9b6cf:#bdb6d8;--hbcd0e8:#cfc9e6;--hbcd7ee:#d2ccea;--hc9a24b:#d98e5f;--he6c878:#f0b88f;--hf3dfa4:#f7d2b4;--hd79a2b:#e0905a;--he09632:#e48a52;--hb8861f:#c27a4a;--hecc86f:#efb085;--hf6e19a:#f6caa8;--hffe9a8:#f9d7bd;--hfff0b8:#fbe0c8;--hf4b24c:#f09a60;--he3cf94:#e8bf9c;--bg:#120f1f;--card:rgba(255,255,255,.07);--ink:#f3eefc;--mut:#b6aed2;--line:rgba(255,255,255,.14)}
 html[data-skin=modern] body{background:radial-gradient(520px 380px at 92% -4%,rgba(217,142,95,.30),transparent 70%),radial-gradient(520px 520px at -10% 55%,rgba(110,90,230,.25),transparent 70%),linear-gradient(180deg,#191330,#0b0912) fixed!important;color:#f3eefc}
 html[data-skin=modern] body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><g fill='none' stroke='%23d98e5f' stroke-width='1'><path d='M32 6l7 12 13-3-3 13 12 7-12 7 3 13-13-3-7 12-7-12-13 3 3-13-12-7 12-7-3-13 13 3z'/></g></svg>");opacity:.06;pointer-events:none}
@@ -555,7 +570,7 @@ function applyTheme(t, save){
   try{ renderPoster(); renderStrip(); renderDays(); renderSel(); }catch(e){}
 }
 const LOOKS = {
-  navy:   {n:'كحلي كلاسيك', th:'navy',      sk:'classic', st:'a', hd:'b'},
+  navy:   {n:'كحلي كلاسيك', th:'navy',      sk:'deep',    st:'c', hd:'b'},
   gold:   {n:'ورقي فاتح',   th:'parchment', sk:'light',   st:'a', hd:'p'},
   emerald:{n:'زمردي',       th:'emerald',   sk:'classic', st:'c', hd:'b'},
   glass:  {n:'زجاجي بنفسجي', th:'navy',      sk:'modern',  st:'b', hd:'p'},
@@ -756,7 +771,7 @@ function initRem(){
 function applyTk(){} // المسبحة بقت تصميم واحد
 function initTk(){} // اتشال مفتاح خشبية/رقمية
 
-const SKINS = {classic:'كلاسيك', light:'فاتح', modern:'عصري'};
+const SKINS = {classic:'كلاسيك', light:'فاتح', modern:'عصري', deep:'كحلي كامل'};
 function applySkin(k,save){ if(!SKINS[k]) k = 'classic'; document.documentElement.dataset.skin = k;
   if(save){ try { localStorage.setItem('rk_skin', k); } catch(e){} }
   document.querySelectorAll('.sksw button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
@@ -1314,7 +1329,7 @@ $('#bQ').onclick = async () => {
 $('#greet').innerHTML = `رمضان كريم وكل عام وأنتم بخير<br>تقبّل الله منا ومنكم صالح الأعمال<small>${C.name}</small><div class="soc" id="soc"></div>`;
 [['wa','واتساب',v=>/^https?:/.test(v)?v:'https://wa.me/'+v.replace(/\D/g,'')],['fb','فيسبوك',v=>v],['ig','إنستجرام',v=>v],['tiktok','تيك توك',v=>v],['map','الموقع على الخريطة',v=>v]]
  .forEach(([k,l,f]) => { if(C[k]) { const a = document.createElement('a'); a.href = f(C[k]); a.target = '_blank'; a.rel = 'noopener'; a.textContent = l; $('#soc').appendChild(a); } });
-const APP_VER = '2.9.6';
+const APP_VER = '2.9.8';
 $('#title').onclick = () => { showTab('more'); const b = document.querySelector('.moresg button[data-p="1"]'); if(b) b.click(); const c = document.getElementById('citySel'); if(c){ c.scrollIntoView({block:'center'}); try{ c.focus(); }catch(e){} } };
 $('#foot').textContent = `رمضان كريم ${ar(HIJRI_YEAR)}هـ - ${C.name} · نسخة ${ar(APP_VER)}`;
 
@@ -1529,10 +1544,10 @@ function drawCal(logoImg, opt){ opt = opt || {};
     x.strokeStyle = '#c9a24b'; x.lineWidth = 2.5; x.beginPath(); x.moveTo(W/2-190,292); x.lineTo(W/2+190,292); x.stroke(); x.fillStyle = '#c9a24b'; x.save(); x.translate(W/2,292); x.rotate(Math.PI/4); x.fillRect(-9,-9,18,18); x.restore();
     x.fillStyle = '#f3dfa4'; x.font = `400 62px ${LZ}`; x.fillText(dt, W/2, 362);
   } else {
-    drawMedal(x,W/2,95,58,logoImg,opt,F);
-    let fs = 84; x.font = `400 ${fs}px ${LZ}`; while(fs > 40 && Math.max(x.measureText(nm).width, x.measureText('إمساكية رمضان').width) > 900){ fs -= 2; x.font = `400 ${fs}px ${LZ}`; }
+    let fs = 108; x.font = `400 ${fs}px ${LZ}`; while(fs > 44 && Math.max(x.measureText(nm).width, x.measureText('إمساكية رمضان').width) > 760){ fs -= 2; x.font = `400 ${fs}px ${LZ}`; }
+    const y1 = nm ? 168 : 214;
     x.shadowColor = 'rgba(0,0,0,.45)'; x.shadowBlur = 10; x.shadowOffsetY = 3;
-    if(nm){ x.fillStyle = '#f3dfa4'; x.fillText(nm, W/2, 212); } x.fillStyle = '#fff'; x.fillText('إمساكية رمضان', W/2, 212 + Math.round(fs*1.12));
+    if(nm){ x.fillStyle = '#f3dfa4'; x.fillText(nm, W/2, y1); } x.fillStyle = '#fff'; x.fillText('إمساكية رمضان', W/2, y1 + (nm ? Math.round(fs*1.14) : 0));
     x.shadowColor = 'transparent'; x.shadowBlur = 0; x.shadowOffsetY = 0;
     x.fillStyle = '#e6c878'; x.font = `400 52px ${LZ}`; x.fillText(dt, W/2, 366);
   }
@@ -1540,8 +1555,8 @@ function drawCal(logoImg, opt){ opt = opt || {};
   const px = 60, py = 398, pw = 960, ph = 1190;
   const panel = (ins, fill, stroke, lw) => { x.beginPath(); x.roundRect(px+ins,py+ins,pw-2*ins,ph-2*ins,[170-ins,170-ins,26,26]); if(fill){ x.fillStyle = fill; x.fill(); } if(stroke){ x.strokeStyle = stroke; x.lineWidth = lw; x.stroke(); } };
   x.shadowColor = 'rgba(0,0,0,.5)'; x.shadowBlur = 40; x.shadowOffsetY = 14; panel(0,'#f8f1de','#c9a24b',8); x.shadowColor = 'transparent'; panel(16,null,'#0b1d3a',3); panel(26,null,'#c9a24b',1.5);
-  if((window.__hd||'b') === 'b'){ drawMedal(x,W/2,py+66,60,logoImg,opt,F); }
-  else { x.save(); x.translate(W/2,py); x.rotate(Math.PI/4); x.fillStyle = '#c9a24b'; x.fillRect(-13,-13,26,26); x.restore(); }
+  drawMedal(x,W/2,py+66,60,logoImg,opt,F);
+  if((window.__hd||'b') !== 'b'){ x.save(); x.translate(W/2,py); x.rotate(Math.PI/4); x.fillStyle = '#c9a24b'; x.fillRect(-13,-13,26,26); x.restore(); }
   // شارة العنوان
   x.fillStyle = '#0b1d3a'; x.beginPath(); x.roundRect(W/2-230,py+134,460,50,25); x.fill(); x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.stroke();
   x.fillStyle = '#e6c878'; x.font = `900 28px ${F}`; x.fillText('٣٠ يوم  ·  شهر مبارك', W/2, py+168);

@@ -1,5 +1,5 @@
 const V = 'rk-v2.9.5';
-const CORE = ["./", "index.html", "manifest.webmanifest", "app-icon-180.png", "app-icon-192.png", "app-icon-512.png", "app-maskable-192.png", "app-maskable-512.png", "app-favicon-32.png", "icon-180.png", "icon-192.png", "icon-512.png", "maskable-192.png", "maskable-512.png", "manifest-ahmed.webmanifest", "ahmed.jpg", "manifest-mostaqbal.webmanifest", "mostaqbal.png", "manifest-madina.webmanifest", "manifest-yasser.webmanifest", "manifest-eng.abdelmenaam.webmanifest", "madina.png"];
+const CORE = ["./", "index.html", "manifest.webmanifest", "app-icon-180.png", "app-icon-192.png", "app-icon-512.png", "app-maskable-192.png", "app-maskable-512.png", "app-favicon-32.png", "ahmed.jpg", "mostaqbal.png", "madina.png"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.allSettled(CORE.map(u => c.add(new Request(u,{cache:'reload'}))))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

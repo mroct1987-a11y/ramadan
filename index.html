@@ -1121,11 +1121,12 @@ function fmt(min){ let h = Math.floor(min/60)%24, m = min%60; const p = h>=12 ? 
 /* ====== بيانات العميل ====== */
 function pickClient(){
   let u = new URLSearchParams(location.search).get('c') || (location.hash.match(/^#\/?([\w-]+)/)||[])[1];
+  if(!u){ try { if(matchMedia('(display-mode: standalone)').matches || navigator.standalone) u = localStorage.getItem('rk_c'); } catch(e){} }
   if(!u) return GEN;
   return CLIENTS.find(c => c.slug === String(u).trim().toLowerCase()) || GEN;
 }
 const C = pickClient();
-try { localStorage.setItem('rk_c', C.slug); } catch(e){}
+try { if(C.slug) localStorage.setItem('rk_c', C.slug); } catch(e){}
 let CITY_NAME = C.city, geo0 = (C.lat && C.lng) ? [C.lat, C.lng] : (CITIES[C.city] || CITIES['طنطا']);
 try { const sv = JSON.parse(localStorage.getItem('rk_loc')||'null'); if(sv){ if(sv.g && isFinite(sv.lat) && isFinite(sv.lng)){ geo0 = [sv.lat, sv.lng]; CITY_NAME = 'موقعي'; } else if(sv.n && CITIES[sv.n]){ geo0 = CITIES[sv.n]; CITY_NAME = sv.n; } } } catch(e){}
 const geo = geo0;
@@ -1635,7 +1636,7 @@ $('#bInstall').onclick = async () => {
 (function(){
   const head = document.head, add = (rel, href) => { const l = document.createElement('link'); l.rel = rel; l.href = href; head.appendChild(l); };
   if(FOLDER_MODE){
-    add('manifest', C.slug ? `manifest-${C.slug}.webmanifest` : 'manifest.webmanifest'); add('apple-touch-icon', 'app-icon-180.png'); {const l=document.createElement('link');l.rel='icon';l.type='image/png';l.sizes='32x32';l.href='app-favicon-32.png';head.appendChild(l);}
+    add('manifest', 'manifest.webmanifest'); add('apple-touch-icon', 'app-icon-180.png'); {const l=document.createElement('link');l.rel='icon';l.type='image/png';l.sizes='32x32';l.href='app-favicon-32.png';head.appendChild(l);}
     if('serviceWorker' in navigator && location.protocol !== 'file:'){ const had = !!navigator.serviceWorker.controller; let rl = false;
       navigator.serviceWorker.addEventListener('controllerchange', () => { if(had && !rl){ rl = true; location.reload(); } });
       navigator.serviceWorker.register('sw.js').then(r => { try { r.update(); } catch(e){} }).catch(() => {}); }

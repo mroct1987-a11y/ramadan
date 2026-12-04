@@ -182,9 +182,9 @@ const FOLDER_MODE = true;    // true في نسخة الفولدر (manifest + sw
 const PRAYER_METHOD = {fajr:19.5, isha:17.5, imsakMin:10};
 /* كل عميل سطر واحد. المدينة من قائمة CITIES أو أضف lat,lng في السطر */
 const CLIENTS = [
-  { slug:'ahmed', name:'أحمد عبدالعال', title:'معلم المواد الفلسفية', phone:'01229080711', logo:'logos/ahmed.jpg', city:'طنطا', wa:'01229080711', fb:'', ig:'', tiktok:'', map:'' },
-  { slug:'mostaqbal', name:'مدرسة مستقبل مصر', title:'', phone:'', logo:'logos/mostaqbal.png', city:'طنطا', wa:'', fb:'', ig:'', tiktok:'', map:'' },
-  { slug:'madina', name:'مدرسة المدينة للغات', title:'Al-Madina Language Schools', phone:'', logo:'logos/madina.png', city:'طنطا', wa:'', fb:'', ig:'', tiktok:'', map:'' },
+  { slug:'ahmed', name:'أحمد عبدالعال', title:'معلم المواد الفلسفية', phone:'01229080711', logo:'ahmed.jpg', city:'طنطا', wa:'01229080711', fb:'', ig:'', tiktok:'', map:'' },
+  { slug:'mostaqbal', name:'مدرسة مستقبل مصر', title:'', phone:'', logo:'mostaqbal.png', city:'طنطا', wa:'', fb:'', ig:'', tiktok:'', map:'' },
+  { slug:'madina', name:'مدرسة المدينة للغات', title:'Al-Madina Language Schools', phone:'', logo:'madina.png', city:'طنطا', wa:'', fb:'', ig:'', tiktok:'', map:'' },
 ];
 const CITIES = {
   'طنطا':[30.7865,31.0004],'القاهرة':[30.0444,31.2357],'الإسكندرية':[31.2001,29.9187],'المنصورة':[31.0409,31.3785],
@@ -512,7 +512,7 @@ $('#bInstall').onclick = async () => {
 (function(){
   const head = document.head, add = (rel, href) => { const l = document.createElement('link'); l.rel = rel; l.href = href; head.appendChild(l); };
   if(FOLDER_MODE){
-    add('manifest', `manifest-${C.slug}.webmanifest`); add('apple-touch-icon', 'icons/icon-180.png');
+    add('manifest', `manifest-${C.slug}.webmanifest`); add('apple-touch-icon', 'icon-180.png');
     if('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
     return;
   }

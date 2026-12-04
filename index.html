@@ -720,8 +720,8 @@ const REM_KEY='rk_rem';
 function remLoad(){ try { return Object.assign({on:false,lead:15,last:{}}, JSON.parse(localStorage.getItem(REM_KEY)||'{}')); } catch(e){ return {on:false,lead:15,last:{}}; } }
 function remSave(o){ try { localStorage.setItem(REM_KEY, JSON.stringify(o)); } catch(e){} }
 async function remNotify(title, body){
-  try { const reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration(); if(reg && reg.showNotification){ await reg.showNotification(title, {body, icon:'icon-192.png', lang:'ar', dir:'rtl'}); return; } } catch(e){}
-  try { new Notification(title, {body, icon:'icon-192.png', lang:'ar', dir:'rtl'}); } catch(e){}
+  try { const reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration(); if(reg && reg.showNotification){ await reg.showNotification(title, {body, icon:'app-icon-192.png', lang:'ar', dir:'rtl'}); return; } } catch(e){}
+  try { new Notification(title, {body, icon:'app-icon-192.png', lang:'ar', dir:'rtl'}); } catch(e){}
 }
 function remCheck(){
   const o = remLoad(); if(!o.on || !('Notification' in window) || Notification.permission !== 'granted' || todayIdx < 0) return;
@@ -1635,7 +1635,7 @@ $('#bInstall').onclick = async () => {
 (function(){
   const head = document.head, add = (rel, href) => { const l = document.createElement('link'); l.rel = rel; l.href = href; head.appendChild(l); };
   if(FOLDER_MODE){
-    add('manifest', C.slug ? `manifest-${C.slug}.webmanifest` : 'manifest.webmanifest'); add('apple-touch-icon', 'icon-180.png');
+    add('manifest', C.slug ? `manifest-${C.slug}.webmanifest` : 'manifest.webmanifest'); add('apple-touch-icon', 'app-icon-180.png'); {const l=document.createElement('link');l.rel='icon';l.type='image/png';l.sizes='32x32';l.href='app-favicon-32.png';head.appendChild(l);}
     if('serviceWorker' in navigator && location.protocol !== 'file:'){ const had = !!navigator.serviceWorker.controller; let rl = false;
       navigator.serviceWorker.addEventListener('controllerchange', () => { if(had && !rl){ rl = true; location.reload(); } });
       navigator.serviceWorker.register('sw.js').then(r => { try { r.update(); } catch(e){} }).catch(() => {}); }

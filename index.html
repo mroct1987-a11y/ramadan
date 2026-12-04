@@ -75,7 +75,7 @@ td::before{content:attr(data-l);display:block;font-size:11px;color:var(--mut);fo
 tr.today td::before{color:var(--navy)}
 td:nth-child(1){grid-column:1/2;font-size:20px;color:var(--gold)}td:nth-child(2){grid-column:2/4}
 }
-header{position:relative}
+header{position:relative;z-index:90}
 header::before,header::after{content:"";position:absolute;left:6px;right:6px;height:60px;pointer-events:none;background-repeat:no-repeat;opacity:.9}
 header::before{top:6px;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'><g transform='translate(0 0) scale(1 1)' fill='none' stroke='%23c9a24b'><path d='M3 40V3H40' stroke-width='2'/><path d='M10 30V10H30' stroke-width='1' opacity='.7'/><circle cx='3' cy='3' r='2.5' fill='%23c9a24b'/><path d='M14 14l5 0l-5 5z' fill='%23c9a24b' stroke='none'/></g></svg>"),url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'><g transform='translate(60 0) scale(-1 1)' fill='none' stroke='%23c9a24b'><path d='M3 40V3H40' stroke-width='2'/><path d='M10 30V10H30' stroke-width='1' opacity='.7'/><circle cx='3' cy='3' r='2.5' fill='%23c9a24b'/><path d='M14 14l5 0l-5 5z' fill='%23c9a24b' stroke='none'/></g></svg>");background-position:right top,left top;background-size:44px 44px}
 header::after{bottom:10px;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'><g transform='translate(0 60) scale(1 -1)' fill='none' stroke='%23c9a24b'><path d='M3 40V3H40' stroke-width='2'/><path d='M10 30V10H30' stroke-width='1' opacity='.7'/><circle cx='3' cy='3' r='2.5' fill='%23c9a24b'/><path d='M14 14l5 0l-5 5z' fill='%23c9a24b' stroke='none'/></g></svg>"),url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'><g transform='translate(60 60) scale(-1 -1)' fill='none' stroke='%23c9a24b'><path d='M3 40V3H40' stroke-width='2'/><path d='M10 30V10H30' stroke-width='1' opacity='.7'/><circle cx='3' cy='3' r='2.5' fill='%23c9a24b'/><path d='M14 14l5 0l-5 5z' fill='%23c9a24b' stroke='none'/></g></svg>");background-position:right bottom,left bottom;background-size:44px 44px}
@@ -1314,7 +1314,7 @@ $('#bQ').onclick = async () => {
 $('#greet').innerHTML = `رمضان كريم وكل عام وأنتم بخير<br>تقبّل الله منا ومنكم صالح الأعمال<small>${C.name}</small><div class="soc" id="soc"></div>`;
 [['wa','واتساب',v=>/^https?:/.test(v)?v:'https://wa.me/'+v.replace(/\D/g,'')],['fb','فيسبوك',v=>v],['ig','إنستجرام',v=>v],['tiktok','تيك توك',v=>v],['map','الموقع على الخريطة',v=>v]]
  .forEach(([k,l,f]) => { if(C[k]) { const a = document.createElement('a'); a.href = f(C[k]); a.target = '_blank'; a.rel = 'noopener'; a.textContent = l; $('#soc').appendChild(a); } });
-const APP_VER = '2.9.5';
+const APP_VER = '2.9.6';
 $('#title').onclick = () => { showTab('more'); const b = document.querySelector('.moresg button[data-p="1"]'); if(b) b.click(); const c = document.getElementById('citySel'); if(c){ c.scrollIntoView({block:'center'}); try{ c.focus(); }catch(e){} } };
 $('#foot').textContent = `رمضان كريم ${ar(HIJRI_YEAR)}هـ - ${C.name} · نسخة ${ar(APP_VER)}`;
 

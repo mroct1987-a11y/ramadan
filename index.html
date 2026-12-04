@@ -312,7 +312,7 @@ html:not([data-lay=p]) #next{display:none}
 .chips5 div.nx{background:var(--hc9a24b);border-color:var(--hc9a24b)}.chips5 div.nx b,.chips5 div.nx span{color:#0b1d3a}
 .chips5 div.past{opacity:.5}
 /* C focus */
-.lc-h{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.lc-h{flex:none;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .lc-h small{font-size:16px;color:var(--he6c878)}
 .lc-h strong{direction:ltr;font-size:clamp(54px,17vw,92px);font-weight:900;color:#fff;text-shadow:0 0 30px rgba(230,200,120,.45);font-variant-numeric:tabular-nums;line-height:1.1}
 .lc-h span{font-size:14px;color:var(--ha9b6cf);margin-top:4px}
@@ -321,7 +321,46 @@ html[data-lay=c] .sd{flex:none;width:34px;height:30px;font-size:13px}
 html[data-lay=c] .strip::-webkit-scrollbar{display:none!important}
 html #lay{background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important;border-radius:0!important}
 @media(max-height:720px){html:not([data-lay=c]) .strip{gap:3px!important}html:not([data-lay=c]) .sd{height:26px;font-size:13px}.la-i .n{font-size:15px}.la-i .tm{font-size:15px}.la-i.big .n,.la-i.big .tm{font-size:18px}.la-i.big{height:34px}.lcd1 strong{font-size:24px}#lay .pn{padding:10px 14px}}
-</style>
+
+.moresg{display:flex;gap:6px;justify-content:center;margin:6px 0 10px}.moresg button{border-radius:20px;color:var(--ink);padding:5px 14px;font-size:13px}.moresg button.on{background:var(--hc9a24b);color:var(--h0b1d3a)}
+.trk{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}.trk button{border-radius:14px;color:var(--ink);padding:9px 4px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px}
+.trk button.on{background:var(--hc9a24b);color:var(--h0b1d3a)}.trk button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.0}.trk button.on svg{opacity:1}
+.trkm{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:8px 0}.trkm button{height:30px;padding:0;border-radius:8px;font-size:12px;color:var(--ink);border-width:1px;position:relative;overflow:hidden}
+.trkm button i{position:absolute;inset:auto 0 0 0;background:var(--hc9a24b);opacity:.55}.trkm button b{position:relative}.trkm button.sel{outline:2px solid var(--ink)}
+.trks{font-size:13px;color:var(--mut);text-align:center}
+.kh{display:flex;gap:8px;align-items:center;margin:8px 0}.kh .bar{flex:1;height:8px;border-radius:8px;background:var(--line);overflow:hidden}.kh .bar i{display:block;height:100%;background:var(--hc9a24b)}
+.kh button.on{background:var(--hc9a24b);color:var(--h0b1d3a)}
+.cityrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.cityrow select{flex:1;min-width:140px;font:inherit;font-weight:800;padding:8px;border-radius:12px;border:2px solid var(--hc9a24b);background:var(--card);color:var(--ink)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;z-index:200;background:#0b1d3a;color:#fff;border:1px solid var(--hc9a24b);border-radius:18px;padding:8px 16px;font-size:14px;max-width:90vw;text-align:center;display:none}
+html[data-lay=c] .strip{display:grid!important;overflow:visible!important}
+html[data-lay=c] .sd{width:auto;height:28px;font-size:13px}
+.lh .shb{width:30px;height:30px}.lh .shb svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tsb-cnt,#tasbih .tsb-cnt{font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif!important;letter-spacing:0!important;direction:ltr}
+.lcgrp{margin:auto 0;display:flex;flex-direction:column;gap:14px}
+
+.dlist{display:flex;flex-direction:column;gap:7px}
+.dr{display:flex!important;align-items:center;gap:10px;width:100%;border-radius:14px!important;color:var(--ink)!important;padding:8px 10px!important;text-align:right;font-size:15px}
+.dr b{font-size:17px;font-weight:900;white-space:nowrap;min-width:78px}
+.dr .mid{flex:1;font-size:13px;line-height:1.35;color:var(--mut)}
+.dr .tm{background:var(--hc9a24b);color:var(--h0b1d3a);border-radius:10px;padding:3px 10px;font-size:15px;font-weight:900;text-align:center;line-height:1.25;white-space:nowrap}
+.dr .tm small{display:block;font-size:10.5px;font-weight:800}
+.dr.sel{outline:2px solid var(--ink)}.dr.today{border-color:var(--ink)!important}
+.woodbtns{display:none}
+#tasbih[data-tk=wood] .tsb-pad{background:repeating-linear-gradient(97deg,rgba(90,40,10,.0) 0 7px,rgba(90,40,10,.18) 7px 9px,rgba(255,200,120,.08) 9px 15px),repeating-linear-gradient(83deg,rgba(60,25,5,.0) 0 23px,rgba(60,25,5,.22) 23px 25px),linear-gradient(160deg,#c98a45,#a35f26 55%,#8a4a1c)!important;border:3px solid #6e3913!important;border-radius:40px 40px 52px 52px;box-shadow:inset 0 3px 0 rgba(255,230,180,.45),inset 0 -12px 26px rgba(50,20,0,.45),0 6px 16px rgba(0,0,0,.35)}
+#tasbih[data-tk=wood] .lcd{background:linear-gradient(180deg,#a8f08a,#52c13d 60%,#3da52e);border:5px solid #111;border-radius:20px;box-shadow:inset 0 0 14px rgba(0,60,0,.45),0 2px 0 rgba(255,255,255,.2)}
+#tasbih[data-tk=wood] .lcd-top{color:#0d3a0a}#tasbih[data-tk=wood] .lcd-top i{background:#0d3a0a;box-shadow:none}
+#tasbih[data-tk=wood] .tsb-dk{color:#0d3a0a!important}
+#tasbih[data-tk=wood] .tsb-cnt{color:#0a2e08!important;text-shadow:none!important;text-align:right;direction:ltr;padding:0 8px}
+#tasbih[data-tk=wood] .tsb-bar{background:rgba(10,46,8,.25)}#tasbih[data-tk=wood] .tsb-bar i{background:#0a2e08}
+#tasbih[data-tk=wood] .tsb-sub{color:#0d3a0a!important}
+#tasbih[data-tk=wood] .woodbtns{display:flex;justify-content:center;gap:34px;margin:8px 0 0;flex:none}
+#tasbih[data-tk=wood] .woodbtns button{width:42px;height:42px;padding:0;border-radius:50%;border:2px solid #5a2e0e;background:radial-gradient(circle at 35% 30%,#f3d9a6,#c9984f 60%,#8a5a22);box-shadow:0 3px 0 #4a230a,inset 0 2px 2px rgba(255,255,255,.5);color:#3a1c05;font-size:11px;font-weight:900}
+#tasbih[data-tk=wood] .woodbtns button:active{transform:translateY(2px);box-shadow:0 1px 0 #4a230a}
+#tasbih[data-tk=wood] .tsb-str{background:linear-gradient(#0000,#c4161c 12%,#c4161c 88%,#0000);width:5px}
+#tasbih[data-tk=wood] .tsb-stage{background:none}
+#tasbih[data-tk=wood] .tsb-msg{color:#fbe9c4!important}
+#tasbih[data-tk=wood] .tsb-x{color:#fbe9c4}
+@media(max-height:700px){#tasbih[data-tk=wood] .tsb-cnt{font-size:38px!important}#tasbih[data-tk=wood] .tsb-dk{font-size:17px!important}#tasbih[data-tk=wood] .lcd-top{display:none}#tasbih[data-tk=wood] .woodbtns{margin-top:4px}#tasbih[data-tk=wood] .woodbtns button{width:36px;height:36px}#tasbih[data-tk=wood] .tsb-pad{padding:8px 10px}}</style>
 </head>
 <body>
 <header>
@@ -333,7 +372,7 @@ html #lay{background:transparent!important;border:0!important;padding:0!importan
   <div class="menu" id="menu">
     <button id="bExport"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> صورة الـ٣٠ يوم</button>
     <button id="bCal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg> تقويم للمشاركة</button>
-    <button id="bInstall"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> تثبيت كتطبيق</button>
+    <button id="bShare"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.6M8.2 13.2l7.6 4.6"/></svg> مشاركة اليوم على واتساب</button><button id="bInstall"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> تثبيت كتطبيق</button>
     <div class="mth"><b>التصميم</b><div class="laysw"></div></div><div class="mth"><b>اللون</b><div class="thsw"></div></div>
   </div>
 </header>
@@ -344,11 +383,11 @@ html #lay{background:transparent!important;border:0!important;padding:0!importan
     <div class="row" style="justify-content:center;margin-top:10px"><button id="bDay"><svg class="i" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>حفظ صورة اليوم</button></div>
     <div class="note" id="ddate" style="text-align:center"></div>
   </section></div>
-<div class="tab" id="t-month" hidden><div class="seg"><button data-m="grid" class="on">شبكة الأيام</button><button data-m="table">الجدول الكامل</button></div><div id="m-grid"><section id="home"><h2>أيام رمضان</h2><div class="hexes" id="days"></div><div class="note" style="text-align:center;margin-top:8px">اضغط على اليوم لعرض ورقته</div></section></div><div id="m-table" hidden><section><h2>إمساكية الشهر كاملة</h2>
+<div class="tab" id="t-month" hidden><div class="seg"><button data-m="list" class="on">قائمة الأيام</button><button data-m="grid">شبكة الأيام</button><button data-m="table">الجدول الكامل</button></div><div id="m-list"><section><h2>أيام رمضان ١٤٤٨</h2><div class="dlist" id="dlist"></div></section></div><div id="m-grid" hidden><section id="home"><h2>أيام رمضان</h2><div class="hexes" id="days"></div><div class="note" style="text-align:center;margin-top:8px">اضغط على اليوم لعرض ورقته</div></section></div><div id="m-table" hidden><section><h2>إمساكية الشهر كاملة</h2>
     <div class="tw"><table id="tbl"><thead><tr><th>اليوم</th><th>التاريخ</th><th>الإمساك</th><th>الفجر</th><th>الشروق</th><th>الظهر</th><th>العصر</th><th>المغرب</th><th>الإفطار</th><th>العشاء</th></tr></thead><tbody></tbody></table></div>
     <div class="note">المواعيد محسوبة داخل الصفحة (طريقة الهيئة المصرية العامة للمساحة: الفجر ١٩٫٥° والعشاء ١٧٫٥°) وتعمل بدون إنترنت. الإفطار = المغرب. الإمساك قبل الفجر بـ١٠ دقائق. قد يختلف التقويم المحلي بدقيقة أو دقيقتين.</div>
   </section></div></div>
-<div class="tab" id="t-tasbih" hidden><section id="tasbih" class="tsb"><h2>المسبحة الإلكترونية</h2>
+<div class="tab" id="t-tasbih" hidden><section id="tasbih" class="tsb" data-tk="wood"><h2>المسبحة الإلكترونية</h2>
     <div class="tsb-chips" id="tchips"></div>
     <div class="tsb-row" id="tctl">
       <button class="tg" data-g="33">٣٣</button><button class="tg" data-g="99">٩٩</button><button class="tg" data-g="0">مفتوح</button>
@@ -357,9 +396,10 @@ html #lay{background:transparent!important;border:0!important;padding:0!importan
     <div class="tsb-pad" id="tpad">
       <button class="tsb-x" id="tClose" aria-label="إغلاق">&times;</button>
       <div class="lcd"><div class="lcd-top"><i></i><i></i><i></i><span>رمضان كريم</span></div><div class="tsb-dk" id="tdk"></div>
-      <div class="tsb-cnt" id="tcnt">٠</div>
+      <div class="tsb-cnt" id="tcnt">0</div>
       <div class="tsb-bar"><i id="tbar"></i></div>
       <div class="tsb-sub" id="tsub"></div></div>
+      <div class="woodbtns"><button type="button" id="wB1" aria-label="عدّ">عدّ</button><button type="button" id="wB2" aria-label="تصفير">صفّر</button></div>
       <div class="tsb-stage"><div class="tsb-str"></div><div id="tbeads"></div></div>
       <div class="tsb-msg" id="tmsg">&nbsp;</div>
       <div class="note" style="color:var(--ha9b6cf);text-align:center">اضغط في أي مكان داخل المسبحة للعدّ، واضغط مطوّلاً للتصفير. «ملء الشاشة» يخلّي الشاشة كلها مسبحة.</div>
@@ -368,7 +408,7 @@ html #lay{background:transparent!important;border:0!important;padding:0!importan
 <div class="tab" id="t-quran" hidden><section><h2 id="qtitle">ورد اليوم</h2>
     <div class="row"><span class="tag" id="qrange"></span>
       <button id="bQ"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/></svg> اعرض الجزء</button><button id="bQm">أ-</button><button id="bQp">أ+</button></div>
-    <div id="quran"></div>
+    <div class="kh"><button id="bKh" type="button">ختمت جزء اليوم</button><div class="bar"><i id="khBar"></i></div><span id="khTxt" class="note"></span></div><div id="quran"></div>
     <div class="note">ختمة كاملة: جزء كل يوم. نص الجزء يُحمَّل مرة واحدة من الإنترنت ثم يُحفظ في المتصفح.</div>
   </section></div>
 <div class="tab" id="t-more" hidden><section><h2>تصميم صفحة اليوم</h2><div class="laysw"></div><h2 style="margin-top:14px">ألوان الصفحة</h2><div class="thsw"></div></section><section><h2>راديو القرآن الكريم (بث مباشر)</h2>
@@ -381,7 +421,7 @@ html #lay{background:transparent!important;border:0!important;padding:0!importan
   </section><section id="duas"><h2>أدعية الشهر</h2><div id="duaList"></div></section><div class="greet" id="greet"></div></div>
 
 </main>
-<footer id="foot"></footer>
+<div id="toast"></div><footer id="foot"></footer>
 
 <script>
 /* ====== إعدادات سهلة التعديل ====== */
@@ -453,7 +493,7 @@ function renderLay(){
   const x = DAYS[sel], t = x.t, now = nowMin(), cd = cdInfo(t, now);
   const nv = $('#nv').getBoundingClientRect(), top = L.getBoundingClientRect().top;
   const avail = Math.floor(nv.top - top - 8); if(avail > 220) L.style.height = avail + 'px';
-  const head = `<div class="lh"><button type="button" onclick="go(-1)" aria-label="السابق">&rsaquo;</button><span><b>${ar(x.n)} رمضان ${ar(HIJRI_YEAR)}</b> · ${WD[x.wd]} ${ar(x.d)} ${MO[x.m]}</span><button type="button" onclick="go(1)" aria-label="التالي">&lsaquo;</button></div>`;
+  const head = `<div class="lh"><button type="button" onclick="go(-1)" aria-label="السابق">&rsaquo;</button><span><b>${ar(x.n)} رمضان ${ar(HIJRI_YEAR)}</b> · ${WD[x.wd]} ${ar(x.d)} ${MO[x.m]}</span><button type="button" class="shb" onclick="shareWa()" aria-label="مشاركة واتساب"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.6M8.2 13.2l7.6 4.6"/></svg></button><button type="button" onclick="go(1)" aria-label="التالي">&lsaquo;</button></div>`;
   const ev = [['imsak','الإمساك'],['fajr','الفجر'],['dhuhr','الظهر'],['asr','العصر'],['maghrib','المغرب'],['isha','العشاء']];
   const nxk = now == null ? null : (ev.find(e => t[e[0]] > now) || [])[0];
   let h = '';
@@ -472,7 +512,7 @@ function renderLay(){
     h = `<div class="pn">${head}<div class="lb-w"><div class="lb-r"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="${R}" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="12"/><circle cx="150" cy="150" r="${R}" fill="none" stroke="#c9a24b" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(C*fr).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 150 150)"/>${ticks}${now!=null?`<circle cx="${hp[0].toFixed(1)}" cy="${hp[1].toFixed(1)}" r="9" fill="#fff" stroke="#c9a24b" stroke-width="3"/>`:''}</svg><div class="lb-c"><small>${cd.label}</small><strong>${cd.val}</strong><span>${now==null?'':ar(Math.round(fr*100))+'٪ من الصيام'}</span></div></div>`
       + `<div class="chips5">${PR.map(r => `<div class="${r[0]===nxk?'nx':''}${now!=null && t[r[0]] <= now?' past':''}"><b>${r[1]}</b><span>${fmt(t[r[0]]).replace(' ','\u00a0')}</span></div>`).join('')}</div></div></div>`;
   } else {
-    h = `<div class="pn">${head}<div class="lc-h"><small>${cd.label}</small><strong>${cd.val}</strong><span>الإمساك ${fmt(t.imsak)} · الإفطار ${fmt(t.maghrib)}</span></div><div class="chips5">${PR.map(r => `<div class="${r[0]===nxk?'nx':''}${now!=null && t[r[0]] <= now?' past':''}"><b>${r[1]}</b><span>${fmt(t[r[0]]).replace(' ','\u00a0')}</span></div>`).join('')}</div></div>`;
+    h = `<div class="pn">${head}<div class="lcgrp"><div class="lc-h"><small>${cd.label}</small><strong>${cd.val}</strong><span>الإمساك ${fmt(t.imsak)} · الإفطار ${fmt(t.maghrib)}</span></div><div class="chips5">${PR.map(r => `<div class="${r[0]===nxk?'nx':''}${now!=null && t[r[0]] <= now?' past':''}"><b>${r[1]}</b><span>${fmt(t[r[0]]).replace(' ','\u00a0')}</span></div>`).join('')}</div></div></div>`;
   }
   L.innerHTML = h;
 }
@@ -489,6 +529,120 @@ function initLay(){
   applyLay(m || (typeof C !== 'undefined' && C.layout) || 'a', false);
   const rs = renderSel; renderSel = function(){ rs(); renderLay(); };
   setInterval(renderLay, 1000); window.addEventListener('resize', renderLay);
+}
+
+
+function toast(m){ const t = document.getElementById('toast'); if(!t) return; t.textContent = m; t.style.display = 'block'; clearTimeout(toast._t); toast._t = setTimeout(() => { t.style.display = 'none'; }, 4200); }
+function appUrl(){ return location.origin + location.pathname + '?c=' + C.slug; }
+async function shareWa(){
+  const x = DAYS[sel]; try { await document.fonts.load('900 20px Cairo'); } catch(e){}
+  const text = `${C.name} - إمساكية رمضان ${ar(HIJRI_YEAR)}هـ بتوقيت ${CITY_NAME}\n${ar(x.n)} رمضان - ${WD[x.wd]} ${ar(x.d)} ${MO[x.m]}\nالإمساك ${fmt(x.t.imsak)} - المغرب والإفطار ${fmt(x.t.maghrib)}\n${appUrl()}`;
+  const go2 = async lg => {
+    const cv = drawDay(lg), name = `ramadan-${C.slug}-day${x.n}.png`;
+    cv.toBlob(async b => {
+      try { const f = new File([b], name, {type:'image/png'}); if(navigator.canShare && navigator.canShare({files:[f]})){ await navigator.share({files:[f], text}); return; } } catch(e){ if(e && e.name === 'AbortError') return; }
+      const a = document.createElement('a'); a.download = name; a.href = URL.createObjectURL(b); a.click();
+      toast('اتحمّلت صورة اليوم. هيفتح واتساب بالنص والرابط، ضيف الصورة من المعرض.');
+      setTimeout(() => { window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank'); }, 900);
+    }, 'image/png');
+  };
+  if(!C.logo) return go2(null);
+  const im = new Image(); im.onload = () => go2(im); im.onerror = () => go2(null); im.src = C.logo;
+}
+const TRK_KEY = 'rk_trk';
+function trkLoad(){ try { return JSON.parse(localStorage.getItem(TRK_KEY)||'{}') || {}; } catch(e){ return {}; } }
+function trkSave(o){ try { localStorage.setItem(TRK_KEY, JSON.stringify(o)); } catch(e){} }
+const TRK_ITEMS = [['f','صمت'],['p0','الفجر'],['p1','الظهر'],['p2','العصر'],['p3','المغرب'],['p4','العشاء'],['q','ورد القرآن'],['a','الأذكار'],['s','صدقة']];
+const CK = '<svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>';
+function trkCount(d){ return d ? TRK_ITEMS.filter(i => d[i[0]]).length : 0; }
+function renderTrk(){
+  const box = document.getElementById('trkBox'); if(!box) return;
+  const o = trkLoad(), n = DAYS[sel].n, d = o[n] || {};
+  const done = Object.keys(o).filter(k => o[k] && o[k].f).length, qd = Object.keys(o).filter(k => o[k] && o[k].q).length, sd2 = Object.keys(o).filter(k => o[k] && o[k].s).length;
+  box.innerHTML = `<div class="note" style="text-align:center;margin-bottom:4px">${hdate(DAYS[sel])} - ${WD[DAYS[sel].wd]} ${ar(DAYS[sel].d)} ${MO[DAYS[sel].m]}</div><div class="trk">${TRK_ITEMS.map(i => `<button type="button" data-k="${i[0]}" class="${d[i[0]]?'on':''}">${CK}${i[1]}</button>`).join('')}</div>`
+    + `<div class="trkm">${DAYS.map((x,i) => { const c = trkCount(o[x.n]); return `<button type="button" data-i="${i}" class="${i===sel?'sel':''}"><i style="height:${Math.round(c/9*100)}%"></i><b>${ar(x.n)}</b></button>`; }).join('')}</div>`
+    + `<div class="trks">صمت ${ar(done)} من ${ar(30)} يوم · ورد ${ar(qd)} جزء · صدقة ${ar(sd2)} يوم</div>`;
+  renderKh();
+}
+function renderKh(){
+  const b = document.getElementById('bKh'); if(!b) return; const o = trkLoad(), d = o[DAYS[sel].n] || {};
+  b.classList.toggle('on', !!d.q); b.textContent = d.q ? 'تم ختم الجزء ' + ar(DAYS[sel].n) : 'ختمت جزء اليوم';
+  const q = Object.keys(o).filter(k => o[k] && o[k].q).length; document.getElementById('khBar').style.width = (q/30*100)+'%'; document.getElementById('khTxt').textContent = `ختمت ${ar(q)} من ${ar(30)} جزء`;
+}
+function initFeatures(){
+  const tm = document.getElementById('t-more'); if(!tm) return;
+  const kids = [...tm.children];
+  const seg = document.createElement('div'); seg.className = 'moresg'; seg.innerHTML = '<button type="button" data-p="0" class="on">متابعتي</button><button type="button" data-p="1">الإعدادات</button><button type="button" data-p="2">راديو وأدعية</button>';
+  const p0 = document.createElement('div'), p1 = document.createElement('div'), p2 = document.createElement('div'); p1.hidden = p2.hidden = true;
+  p0.innerHTML = '<section><h2>متابعتي اليوم</h2><div id="trkBox"></div><div class="note">بيتحفظ على جهازك فقط.</div></section>';
+  const city = document.createElement('section'); city.innerHTML = '<h2>المدينة والمواعيد</h2><div class="cityrow"><select id="citySel" aria-label="المدينة"></select><button type="button" id="bGps">حدّد موقعي</button></div><div class="note" id="cityNote"></div>';
+  p1.appendChild(kids[0]); p1.appendChild(city); kids.slice(1).forEach(k => p2.appendChild(k));
+  tm.appendChild(seg); tm.appendChild(p0); tm.appendChild(p1); tm.appendChild(p2);
+  seg.onclick = e => { const b = e.target.closest('button'); if(!b) return; seg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); [p0,p1,p2].forEach((p,i) => p.hidden = String(i) !== b.dataset.p); };
+  const sc = document.getElementById('citySel'); sc.innerHTML = Object.keys(CITIES).map(k => `<option value="${k}"${(CITY_NAME===k)?' selected':''}>${k}</option>`).join('') + (CITY_NAME==='موقعي'?'<option selected>موقعي (GPS)</option>':'');
+  document.getElementById('cityNote').textContent = `المواعيد محسوبة لـ ${CITY_NAME} (${geo[0].toFixed(2)}، ${geo[1].toFixed(2)}). لم تتم مقارنتها بإمساكية رسمية.`;
+  sc.onchange = () => { if(!CITIES[sc.value]) return; try { localStorage.setItem('rk_loc', JSON.stringify({n:sc.value})); } catch(e){} location.reload(); };
+  document.getElementById('bGps').onclick = () => { if(!navigator.geolocation){ toast('الموقع غير متاح في المتصفح ده'); return; }
+    toast('جارٍ تحديد موقعك...');
+    navigator.geolocation.getCurrentPosition(p => { try { localStorage.setItem('rk_loc', JSON.stringify({g:1, lat:+p.coords.latitude.toFixed(4), lng:+p.coords.longitude.toFixed(4)})); } catch(e){} location.reload(); },
+      () => toast('ما قدرناش نحدد موقعك. اسمح بالموقع أو اختار مدينة من القايمة.'), {timeout:12000, maximumAge:600000}); };
+  document.getElementById('trkBox').onclick = e => { const b = e.target.closest('button[data-k]'); if(!b) return; const o = trkLoad(), n = DAYS[sel].n; o[n] = o[n] || {}; o[n][b.dataset.k] = o[n][b.dataset.k] ? 0 : 1; trkSave(o); renderTrk(); };
+  document.getElementById('trkBox').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if(!b) return; sel = +b.dataset.i; renderSel(); });
+  document.getElementById('bKh').onclick = () => { const o = trkLoad(), n = DAYS[sel].n; o[n] = o[n] || {}; o[n].q = o[n].q ? 0 : 1; trkSave(o); renderTrk(); };
+  document.getElementById('bShare').onclick = () => { document.getElementById('menu').classList.remove('open'); shareWa(); };
+  const rs2 = renderSel; renderSel = function(){ rs2(); renderTrk(); };
+  renderTrk(); initRem(); initTk();
+}
+
+
+const REM_KEY='rk_rem';
+function remLoad(){ try { return Object.assign({on:false,lead:15,last:{}}, JSON.parse(localStorage.getItem(REM_KEY)||'{}')); } catch(e){ return {on:false,lead:15,last:{}}; } }
+function remSave(o){ try { localStorage.setItem(REM_KEY, JSON.stringify(o)); } catch(e){} }
+async function remNotify(title, body){
+  try { const reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration(); if(reg && reg.showNotification){ await reg.showNotification(title, {body, icon:'icon-192.png', lang:'ar', dir:'rtl'}); return; } } catch(e){}
+  try { new Notification(title, {body, icon:'icon-192.png', lang:'ar', dir:'rtl'}); } catch(e){}
+}
+function remCheck(){
+  const o = remLoad(); if(!o.on || !('Notification' in window) || Notification.permission !== 'granted' || todayIdx < 0) return;
+  const n = new Date(), mins = n.getHours()*60 + n.getMinutes(), t = DAYS[todayIdx].t, dk = DAYS[todayIdx].key;
+  [['maghrib','الإفطار','باقي على أذان المغرب والإفطار'],['imsak','السحور','باقي على الإمساك']].forEach(([k,nm,tx]) => {
+    const left = t[k] - mins;
+    if(left <= o.lead && left > 0 && o.last[k] !== dk){ o.last[k] = dk; remSave(o); remNotify('رمضان كريم', `${tx}: ${ar(left)} دقيقة (${fmt(t[k])})`); }
+  });
+}
+function remUi(){
+  const o = remLoad(), b = document.getElementById('bRem'), nt = document.getElementById('remNote'); if(!b) return;
+  const sup = 'Notification' in window, ok = sup && Notification.permission === 'granted' && o.on;
+  b.classList.toggle('on', ok); b.textContent = ok ? 'التنبيهات شغالة' : 'فعّل التنبيهات';
+  document.getElementById('remLead').value = String(o.lead);
+  nt.textContent = !sup ? 'المتصفح ده مش بيدعم التنبيهات.' : (sup && Notification.permission === 'denied' ? 'التنبيهات ممنوعة من إعدادات المتصفح.' : 'التنبيه بيوصل بس والتطبيق مفتوح أو متثبّت على الشاشة. مش مضمون يوصل لو المتصفح مقفول تماماً.');
+}
+function initRem(){
+  const p1 = document.getElementById('t-more').children[2]; if(!p1) return;
+  const s2 = document.createElement('section');
+  s2.innerHTML = '<h2>التنبيهات</h2><div class="cityrow"><select id="remLead" aria-label="قبل كام دقيقة"><option value="10">قبل ١٠ دقايق</option><option value="15">قبل ١٥ دقيقة</option><option value="30">قبل ٣٠ دقيقة</option></select><button type="button" id="bRem">فعّل التنبيهات</button></div><div class="note" id="remNote"></div>';
+  p1.appendChild(s2);
+  document.getElementById('remLead').onchange = e => { const o = remLoad(); o.lead = +e.target.value; remSave(o); };
+  document.getElementById('bRem').onclick = async () => { const o = remLoad();
+    if(!('Notification' in window)){ remUi(); return; }
+    if(o.on && Notification.permission === 'granted'){ o.on = false; remSave(o); remUi(); toast('اتقفلت التنبيهات'); return; }
+    const p = await Notification.requestPermission(); o.on = p === 'granted'; remSave(o); remUi();
+    if(o.on){ toast('اتفعّلت. جرّب إشعار تجريبي...'); remNotify('رمضان كريم', 'التنبيهات شغالة. هتوصلك قبل الإفطار والسحور.'); } };
+  remUi(); setInterval(remCheck, 20000); remCheck();
+}
+
+
+function applyTk(m,save){ const sc = document.getElementById('tasbih'); if(!sc) return; sc.dataset.tk = m; if(save !== false){ try { localStorage.setItem('rk_tk', m); } catch(e){} }
+  document.querySelectorAll('.tksw button').forEach(b => b.classList.toggle('on', b.dataset.k === m)); setTimeout(() => window.fitTasbih && window.fitTasbih(), 30); }
+function initTk(){
+  let m = 'wood'; try { m = localStorage.getItem('rk_tk') || 'wood'; } catch(e){}
+  document.getElementById('wB1').onclick = () => window.__tsb && window.__tsb.tap();
+  document.getElementById('wB2').onclick = () => window.__tsb && window.__tsb.reset();
+  const p1 = document.getElementById('t-more').children[2]; const sc = document.createElement('section');
+  sc.innerHTML = '<h2>شكل المسبحة</h2><div class="moresg tksw"><button type="button" data-k="wood">خشبية</button><button type="button" data-k="digital">رقمية</button></div>';
+  p1.insertBefore(sc, p1.children[1]);
+  sc.onclick = e => { const b = e.target.closest('button'); if(b) applyTk(b.dataset.k); };
+  applyTk(m, false);
 }
 
 const CLIENTS = [
@@ -574,7 +728,9 @@ function pickClient(){
 }
 const C = pickClient();
 try { localStorage.setItem('rk_c', C.slug); } catch(e){}
-const geo = (C.lat && C.lng) ? [C.lat, C.lng] : (CITIES[C.city] || CITIES['طنطا']);
+let CITY_NAME = C.city, geo0 = (C.lat && C.lng) ? [C.lat, C.lng] : (CITIES[C.city] || CITIES['طنطا']);
+try { const sv = JSON.parse(localStorage.getItem('rk_loc')||'null'); if(sv){ if(sv.g && isFinite(sv.lat) && isFinite(sv.lng)){ geo0 = [sv.lat, sv.lng]; CITY_NAME = 'موقعي'; } else if(sv.n && CITIES[sv.n]){ geo0 = CITIES[sv.n]; CITY_NAME = sv.n; } } } catch(e){}
+const geo = geo0;
 
 /* ====== بناء الأيام ====== */
 const [sy,sm,sd] = RAMADAN_START.split('-').map(Number);
@@ -593,7 +749,7 @@ const hdate = x => `${ar(x.n)} رمضان ${ar(HIJRI_YEAR)}هـ`;
 
 /* ====== الواجهة ====== */
 $('#cname').textContent = C.name; $('#ctitle').textContent = [C.title, C.phone ? ar(C.phone) : ''].filter(Boolean).join(' - ');
-$('#title').textContent = `إمساكية رمضان ${ar(HIJRI_YEAR)}هـ بتوقيت ${C.city}`;
+$('#title').textContent = `إمساكية رمضان ${ar(HIJRI_YEAR)}هـ بتوقيت ${CITY_NAME}`;
 document.title = `رمضان كريم - ${C.name}`;
 (function(){ const L = $('#logo'); const ch = (C.name||'؟').trim()[0].toUpperCase(); L.textContent = ch;
   if(C.logo){ const im = new Image(); im.onload = () => { L.textContent=''; L.appendChild(im); }; im.alt=''; im.src = C.logo; } })();
@@ -601,6 +757,11 @@ document.title = `رمضان كريم - ${C.name}`;
 function renderDays(){
   $('#days').innerHTML = DAYS.map((x,i)=>`<button class="hx${i===sel?' sel':''}${i===todayIdx?' today':''}" data-i="${i}" aria-label="يوم ${ar(x.n)}"><span>${ar(x.n)}<small>${ar(x.d)}/${ar(x.m+1)}</small></span></button>`).join('');
 }
+function renderList(){
+  const box = document.getElementById('dlist'); if(!box) return;
+  box.innerHTML = DAYS.map((x,i) => `<button type="button" class="dr${i===sel?' sel':''}${i===todayIdx?' today':''}" data-i="${i}"><b>${ar(x.n)} رمضان</b><span class="mid">${WD[x.wd]}<br>${gdate(x)}</span><span class="tm"><small>الإفطار</small>${fmt(x.t.maghrib)}</span></button>`).join('');
+}
+document.addEventListener('click', e => { const b = e.target.closest('#dlist .dr'); if(!b) return; sel = +b.dataset.i; renderSel(); showTab('day'); });
 function renderTable(){
   const L = ['اليوم','التاريخ','الإمساك','الفجر','الشروق','الظهر','العصر','المغرب','الإفطار','العشاء'];
   $('#tbl tbody').innerHTML = DAYS.map((x,i)=>{
@@ -663,7 +824,7 @@ function renderSel(){
   $('#qtitle').textContent = `ورد اليوم ${ar(x.n)}: الجزء ${ar(x.n)}`;
   $('#qrange').textContent = `يبدأ من: ${JUZ[sel]}` + (sel<29 ? ` - ويقف قبل: ${JUZ[sel+1]}` : ' - ختام المصحف');
   $('#quran').innerHTML = '';
-  renderDays(); renderTable(); renderPoster(); renderStrip();
+  renderDays(); renderTable(); renderList(); renderPoster(); renderStrip();
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-i]'); if(!t) return;
@@ -743,7 +904,7 @@ function drawAll(logoImg){
   x.fillStyle = '#c9a24b'; x.fillRect(0,hh-8,W,6);
   x.fillStyle = '#e6c878'; x.font = `900 64px ${F}`; x.fillText(C.name, W/2, 78);
   if(C.title||C.phone){ x.fillStyle='#fff'; x.font=`700 28px ${F}`; x.fillText([C.title, C.phone?ar(C.phone):''].filter(Boolean).join(' - '), W/2, 130); }
-  x.fillStyle = '#fff'; x.font = `800 44px ${F}`; x.fillText(`إمساكية رمضان ${ar(HIJRI_YEAR)}هـ بتوقيت ${C.city}`, W/2, 190);
+  x.fillStyle = '#fff'; x.font = `800 44px ${F}`; x.fillText(`إمساكية رمضان ${ar(HIJRI_YEAR)}هـ بتوقيت ${CITY_NAME}`, W/2, 190);
   if(logoImg){ x.save(); x.beginPath(); x.arc(pad+80, 100, 70, 0, 7); x.clip(); x.drawImage(logoImg, pad+10, 30, 140, 140); x.restore(); }
   DAYS.forEach((d,i) => {
     const c = i % cols, r = Math.floor(i/cols), px = W - pad - (c+1)*cw - c*pad, py = hh + pad + r*(ch+pad);
@@ -852,7 +1013,7 @@ const __TSB = (function(){
   const vib = p => { if(!st.mute && navigator.vibrate) try { navigator.vibrate(p); } catch(e){} };
   function ui(){
     const d = st.d, c = st.cnt[d];
-    $('#tdk').textContent = DK[d]; $('#tcnt').textContent = ar(c);
+    $('#tdk').textContent = DK[d]; $('#tcnt').textContent = String(c);
     $('#tbar').style.width = (st.goal ? Math.min(100, c/st.goal*100) : 0)+'%';
     $('#tsub').textContent = `الهدف: ${st.goal ? ar(st.goal) : 'مفتوح'} - الدورات: ${ar(st.laps[d])} - إجمالي اليوم: ${ar(st.tot)}`;
     document.querySelectorAll('.tchip').forEach(b => b.classList.toggle('on', +b.dataset.d === d));
@@ -880,7 +1041,7 @@ const __TSB = (function(){
   document.addEventListener('keydown', e => { if(e.key === 'Escape') setFull(false); });
   // ضغط وضغط مطوّل على الباد (وفي ملء الشاشة على كل المساحة)
   let timer = 0, long = false, down = false;
-  const ok = e => !e.target.closest('button');
+  const ok = e => !e.target.closest('button') && !(sec.dataset.tk === 'wood' && !sec.classList.contains('full') && !e.target.closest('.tsb-stage'));
   const area = sec;
   area.addEventListener('pointerdown', e => {
     if(!ok(e)) return; const inPad = e.target.closest('#tpad'); if(!sec.classList.contains('full') && !inPad) return;
@@ -893,7 +1054,7 @@ const __TSB = (function(){
   area.addEventListener('contextmenu', e => { if(e.target.closest('#tpad')) e.preventDefault(); });
   area.addEventListener('keydown', e => { if(e.key === ' ' || e.key === 'Enter'){ if(!e.target.closest('button')){ e.preventDefault(); tap(); } } });
   layout(0); ui();
-  return {tap, reset};
+  window.__tsb = {tap, reset}; return {tap, reset};
 })();
 
 
@@ -964,7 +1125,7 @@ function showTab(t){
 $('#nv').addEventListener('click', e => { const b = e.target.closest('button'); if(b) showTab(b.dataset.t); });
 document.querySelector('.seg').addEventListener('click', e => { const b = e.target.closest('button'); if(!b) return;
   document.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b));
-  $('#m-grid').hidden = b.dataset.m !== 'grid'; $('#m-table').hidden = b.dataset.m !== 'table'; });
+  $('#m-list').hidden = b.dataset.m !== 'list'; $('#m-grid').hidden = b.dataset.m !== 'grid'; $('#m-table').hidden = b.dataset.m !== 'table'; });
 $('#bMenu').onclick = e => { e.stopPropagation(); $('#menu').classList.toggle('open'); };
 document.addEventListener('click', e => { if(!e.target.closest('#menu') && !e.target.closest('#bMenu')) $('#menu').classList.remove('open'); });
 function renderStrip(){
@@ -1005,7 +1166,7 @@ $('#bInstall').onclick = async () => {
   } catch(e){}
 })();
 
-initStyles(); initThemes(); initLay(); renderSel(); tick();
+initStyles(); initThemes(); initLay(); initFeatures(); renderSel(); tick();
 </script>
 </body>
 </html>

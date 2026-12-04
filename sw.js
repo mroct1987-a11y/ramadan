@@ -1,6 +1,6 @@
-const V = 'rk-v1.9';
+const V = 'rk-v2.4.2';
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "maskable-192.png", "maskable-512.png", "manifest-ahmed.webmanifest", "ahmed.jpg", "manifest-mostaqbal.webmanifest", "mostaqbal.png", "manifest-madina.webmanifest", "madina.png"];
-self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.allSettled(CORE.map(u => c.add(u)))).then(() => self.skipWaiting())); });
+self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.allSettled(CORE.map(u => c.add(new Request(u,{cache:'reload'}))))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   const r = e.request; if(r.method !== 'GET') return;

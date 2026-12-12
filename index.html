@@ -526,6 +526,7 @@ html[data-th=parchment] header .btxt,html[data-th=parchment] header .btxt *,html
 .adc:active{transform:scale(.96)}
 .adh{font-size:15px;font-weight:900;margin:14px 0 6px;color:var(--gold)}.ad em:empty{display:none}
 .ds{display:block;font-size:11.5px;font-weight:700;opacity:.85;margin-top:5px;line-height:1.5}
+
 </style>
 <style>
 /* ===== 2.10.14: centered welcome (photo circle, name, desc) + header avatar frame ===== */
@@ -569,10 +570,56 @@ header::after{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3
 #surahBox .ayah{font-size:18px;line-height:2.1;margin:0 0 10px;text-align:justify;color:var(--ink)}
 #surahBox .ayah i{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;border-radius:50%;background:var(--gold);color:#0b1d3a;font-size:11.5px;font-style:normal;font-weight:900;margin-inline-end:7px;vertical-align:middle}
 #qisarList{margin:4px 0 2px}
+/* ===== 2.10.21 masthead header ===== */
+header{position:relative!important;padding:16px 14px 12px!important}
+header::after{display:none!important}
+.brand{align-items:center!important;justify-content:flex-start!important;gap:12px!important;flex-wrap:nowrap!important;width:100%!important}
+.brand>#logo{flex:0 0 auto!important;width:74px!important;height:74px!important;font-size:34px!important;margin:0 14px 0 0!important}
+.brand>.btxt{flex:1 1 auto!important;min-width:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:0!important;padding:0 0 0 12px!important;text-align:center!important}
+.brand>.btxt #cname{font-size:27px!important;font-weight:900!important;line-height:1.1!important;margin:0!important;padding:0!important;width:100%!important;letter-spacing:-.2px!important}
+.brand>.btxt #ctitle{display:flex!important;flex-direction:row!important;align-items:baseline!important;justify-content:center!important;gap:6px!important;margin:6px 0 0!important;width:100%!important;line-height:1.25!important}
+.brand>.btxt #ctitle .cs{display:inline!important;opacity:.7!important;font-size:12px!important;font-style:normal!important}
+.brand>.btxt #ctitle .ctb{font-size:12px!important;font-weight:800!important;white-space:nowrap!important;line-height:1.3!important}
+.brand>.btxt #ctitle .ctp{font-size:11.5px!important;font-weight:800!important;letter-spacing:.2px!important;line-height:1.3!important}
+.brand>.btxt #title{font-size:13px!important;margin:7px 0 0!important;line-height:1.4!important;white-space:normal!important;width:100%!important;opacity:.95!important;text-wrap:balance}
+.brand>.btxt #title::after{content:none!important}
+
+/* ornaments as real elements, symmetric */
+.horn{position:absolute;width:46px;height:46px;pointer-events:none;z-index:2;opacity:.9;background-repeat:no-repeat;background-size:46px 46px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cg transform='translate%280 0%29 scale%281 1%29' fill='none' stroke='%23c9a24b'%3E%3Cpath d='M3 40V3H40' stroke-width='2'/%3E%3Cpath d='M10 30V10H30' stroke-width='1' opacity='.7'/%3E%3Ccircle cx='3' cy='3' r='2.5' fill='%23c9a24b'/%3E%3Cpath d='M14 14l5 0l-5 5z' fill='%23c9a24b' stroke='none'/%3E%3C/g%3E%3C/svg%3E")}
+.horn.h-tl{top:8px;left:10px}
+.horn.h-tr{top:8px;right:10px;transform:scaleX(-1)}
+.horn.h-bl{bottom:8px;left:10px;transform:scaleY(-1)}
+.horn.h-br{bottom:8px;right:10px;transform:scale(-1,-1)}
+#bMenu{left:15px!important;top:14px!important;width:30px!important;height:30px!important;z-index:3!important}
+/* ===== 2.10.21 next banner one-line ===== */
+#next{flex-wrap:nowrap;gap:6px;padding:8px 12px}
+#next .lbl{white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
+#next .big{white-space:nowrap;flex:0 0 auto;line-height:1.25}
+@media(max-width:420px){#next .lbl{font-size:13px}#next .big{font-size:22px}}
+@media(max-width:390px){#next .lbl{font-size:12.5px}#next .big{font-size:20px}}
+@media(max-width:360px){#next .lbl{font-size:11.5px}#next .big{font-size:18px}}
+@media(max-width:330px){#next .lbl{font-size:10.5px}#next .big{font-size:15px}}
+/* ===== 2.10.21 style swatches: four on one row ===== */
+.thsw{gap:6px;flex-wrap:wrap}
+.thsw button{padding:5px 7px;font-size:11.5px;gap:5px;border-width:1.5px}
+.thsw i{width:16px;height:16px;border-width:1.5px}
+@media(max-width:380px){.thsw{gap:4px}.thsw button{padding:4px 6px;font-size:11px;gap:4px}.thsw i{width:15px;height:15px}}
+@media(max-width:340px){.thsw button{flex:1 1 calc(50% - 4px);justify-content:center}}
+/* ===== 2.10.22 focus layout fills the card ===== */
+html[data-lay=c] #lay .lcgrp{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding-bottom:2px}
+html[data-lay=c] #lay .lc-h{flex:1;justify-content:center}
+html[data-lay=c] #lay .lcgrp .chips5{margin-top:0}
+html[data-lay=c] #lay .lc-h strong{font-size:clamp(62px,20vw,104px)}
+html[data-lay=c] #lay .chips5 div{padding:clamp(6px,1.7vh,15px) 2px}
+/* ===== 2.10.22 no stray page scroll on the day tab ===== */
+body:not([data-tab]) main,body[data-tab=day] main{padding-bottom:4px!important}
+body:not([data-tab]) #foot,body[data-tab=day] #foot{display:none}
+/* ===== 2.10.23 header photo clearance on narrow phones ===== */
+@media(max-width:380px){.brand>#logo{margin-right:10px!important}.brand>.btxt{padding-left:10px!important}}
 </style>
 </head>
 <body>
-<header>
+<header id="hdr"><i class="horn h-tl" aria-hidden="true"></i><i class="horn h-tr" aria-hidden="true"></i><i class="horn h-bl" aria-hidden="true"></i><i class="horn h-br" aria-hidden="true"></i>
   <button id="bMenu" class="mbtn" aria-label="القائمة"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button>
   <div class="brand">
     <div class="logo" id="logo"></div>
@@ -693,8 +740,8 @@ const SURAHS={"36":{n:"يسٓ",a:"بِسْمِ ٱللَّهِ ٱلرَّحْمَ
 /* كل عميل سطر واحد. المدينة من قائمة CITIES أو أضف lat,lng في السطر */
 
 const THEMES = {"plum": {"#050f24":"#1b0623","#06112a":"#200729","#07142b":"#21082a","#0a1d42":"#320b41","#0b1d3a":"#2d0c39","#0d2550":"#3d0f4e","#0e2347":"#370f46","#10294f":"#3d124d","#13305c":"#47155a","#16356b":"#531869","#24407a":"#622678","#33445f":"#52345e","#5a6a85":"#795b84","#8a640f":"#8a640f","#9c6f14":"#9c6f14","#a9b6cf":"#c4aace","#b8861f":"#b8861f","#bcd0e8":"#dbbde7","#bcd7ee":"#dfbded","#c9a24b":"#c9a24b","#d79a2b":"#d79a2b","#e09632":"#e09632","#e3cf94":"#e3cf94","#e3d9bd":"#e3d9bd","#e6c878":"#e6c878","#ecc86f":"#ecc86f","#eceef3":"#f1ecf3","#efe4c4":"#efe4c4","#f3dfa4":"#f3dfa4","#f3ead0":"#f3ead0","#f4b24c":"#f4b24c","#f6e19a":"#f6e19a","#f6efc9":"#f6efc9","#f6f1e4":"#f6f1e4","#f8f1de":"#f8f1de","#fbf3dc":"#fbf3dc","#ffe9a8":"#ffe9a8","#fff0b8":"#fff0b8"}, "mist": {"#392718":"#22282f","#402c1b":"#262d35","#412d1c":"#272e36","#5a3e26":"#353f4b","#523a25":"#323a45","#694a2e":"#3f4a58","#60442c":"#3b4551","#694b31":"#414c59","#775638":"#4a5665","#886140":"#556273","#9b7554":"#697686","#826e5d":"#686f77","#ada39a":"#a0a3a7","#7d4317":"#35475f","#8d4e1d":"#3d526d","#c6bbb2":"#b8bbc0","#a76029":"#4e6582","#ded1c6":"#cdd1d7","#e3d4c7":"#cfd4db","#bd7e4e":"#6e839d","#c67335":"#5f7a9c","#d17b38":"#6481a5","#dab192":"#a7b4c5","#dcc7b7":"#c2c9d1","#dca378":"#95a8bf","#e1a170":"#91a6c0","#f1efee":"#efeff0","#f5dfbe":"#ced8e5","#ebc0a0":"#b6c4d5","#f8e6cb":"#d8e0eb","#e69150":"#7c97bb","#edbc97":"#b0c0d4","#fde5c2":"#d3deec","#f9efe1":"#e8ecf2","#fceeda":"#e4eaf2","#ffefd8":"#e3eaf4","#f8c8a3":"#bccbdf","#ffe3b8":"#cdd9ea"}, "teal": {"#050f24":"#042523","#06112a":"#052b29","#07142b":"#062c2a","#0a1d42":"#094340","#0b1d3a":"#0a3b38","#0d2550":"#0b524d","#0e2347":"#0d4845","#10294f":"#0e514c","#13305c":"#115e59","#16356b":"#146d67","#24407a":"#227c77","#33445f":"#32605d","#5a6a85":"#598683","#8a640f":"#8a640f","#9c6f14":"#9c6f14","#a9b6cf":"#a8d0ce","#b8861f":"#b8861f","#bcd0e8":"#bbe9e6","#bcd7ee":"#bbefeb","#c9a24b":"#c9a24b","#d79a2b":"#d79a2b","#e09632":"#e09632","#e3cf94":"#e3cf94","#e3d9bd":"#e3d9bd","#e6c878":"#e6c878","#ecc86f":"#ecc86f","#eceef3":"#ecf3f3","#efe4c4":"#efe4c4","#f3dfa4":"#f3dfa4","#f3ead0":"#f3ead0","#f4b24c":"#f4b24c","#f6e19a":"#f6e19a","#f6efc9":"#f6efc9","#f6f1e4":"#f6f1e4","#f8f1de":"#f8f1de","#fbf3dc":"#fbf3dc","#ffe9a8":"#ffe9a8","#fff0b8":"#fff0b8"}, "emerald": {"#050f24": "#082119", "#06112a": "#0a261d", "#07142b": "#0b271e", "#0a1d42": "#103c2d", "#0b1d3a": "#103529", "#0d2550": "#144937", "#0e2347": "#144132", "#10294f": "#164938", "#13305c": "#1a5541", "#16356b": "#1e624c", "#24407a": "#2d715a", "#33445f": "#375b4f", "#5a6a85": "#5e8175", "#a9b6cf": "#adcbc1", "#bcd0e8": "#c0e4d8", "#bcd7ee": "#c1e9dc", "#eceef3": "#edf2f0", "#efe4c4": "#d8e4cf", "#f3ead0": "#e0ead9", "#f6efc9": "#deebd4", "#f6f1e4": "#ecf2e9", "#f8f1de": "#eaf2e4", "#fbf3dc": "#eaf3e4", "#fff0b8": "#d9edca"}, "parchment": {"#050f24": "#392718", "#06112a": "#402c1b", "#07142b": "#412d1c", "#0a1d42": "#5a3e26", "#0b1d3a": "#523a25", "#0d2550": "#694a2e", "#0e2347": "#60442c", "#10294f": "#694b31", "#13305c": "#775638", "#16356b": "#886140", "#24407a": "#9b7554", "#33445f": "#826e5d", "#5a6a85": "#ada39a", "#8a640f": "#7d4317", "#9c6f14": "#8d4e1d", "#a9b6cf": "#c6bbb2", "#b8861f": "#a76029", "#bcd0e8": "#ded1c6", "#bcd7ee": "#e3d4c7", "#c9a24b": "#bd7e4e", "#d79a2b": "#c67335", "#e09632": "#d17b38", "#e3cf94": "#dab192", "#e3d9bd": "#dcc7b7", "#e6c878": "#dca378", "#ecc86f": "#e1a170", "#eceef3": "#f1efee", "#efe4c4": "#f5dfbe", "#f3dfa4": "#ebc0a0", "#f3ead0": "#f8e6cb", "#f4b24c": "#e69150", "#f6e19a": "#edbc97", "#f6efc9": "#fde5c2", "#f6f1e4": "#f9efe1", "#f8f1de": "#fceeda", "#fbf3dc": "#ffefd8", "#ffe9a8": "#f8c8a3", "#fff0b8": "#ffe3b8"}};
-const TH_NAMES = {"parchment": "ورقي", "teal": "تركواز", "plum": "بنفسجي"};
-const TH_SW = {"parchment": "#e9dcc0", "teal": "#0d3b3a", "plum": "#2b1b3d"};
+const TH_NAMES = {"navy": "كحلي", "parchment": "ورقي", "teal": "تركواز", "plum": "بنفسجي"};
+const TH_SW = {"navy": "#0b1d3a", "parchment": "#e9dcc0", "teal": "#0d3b3a", "plum": "#2b1b3d"};
 let CUR_TH = 'navy';
 function TM(v){ const m = THEMES[CUR_TH]; if(!m || typeof v !== 'string' || v.indexOf('#')<0) return v; return v.replace(/#[0-9a-fA-F]{6}\b/g, h => m[h.toLowerCase()] || h); }
 (function(){
@@ -720,14 +767,15 @@ const LOOKS = {
   teal:     {n:'تركواز',  th:'teal',      sk:'classic', st:'c', hd:'b'},
   plum:     {n:'بنفسجي',  th:'plum',      sk:'classic', st:'c', hd:'b'},
   mist:     {n:'لبني',    th:'mist',      sk:'light',   st:'a', hd:'p'},
-  navy:     {n:'كحلي',    th:'navy',      sk:'deep',    st:'c', hd:'b'},
+  navy:     {n:'كحلي',    th:'navy',      sk:'classic', st:'c', hd:'b'},
   emerald:  {n:'زمردي',   th:'emerald',   sk:'classic', st:'c', hd:'b'},
   glass:    {n:'زجاجي',   th:'navy',      sk:'modern',  st:'b', hd:'p'},
 };
 function applyLook(k, save){
   const L = LOOKS[k]; if(!L) return;
-  applyTheme(L.th, true); applyStyle(L.st, true); applySkin(L.sk, true); applyHd(L.hd, true);
-  if(save !== false){ try { localStorage.setItem('rk_look', k); } catch(e){} }
+  const sv = (save !== false);
+  applyTheme(L.th, sv); applyStyle(L.st, sv); applySkin(L.sk, sv); applyHd(L.hd, sv);
+  if(sv){ try { localStorage.setItem('rk_look', k); } catch(e){} }
   document.querySelectorAll('.lksw button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
 }
 function initThemes(){
@@ -1055,12 +1103,17 @@ function initSkin(){
   hd.innerHTML = Object.keys(HDS).map(x => '<button type="button" data-k="'+x+'">'+HDS[x]+'</button>').join('');
   hd.onclick = e => { const b = e.target.closest('button'); if(b) applyHd(b.dataset.k, true); };
   sc.appendChild(row('الستايل', th));
+  const ly = document.createElement('div'); ly.className = 'laysw';
+  ly.innerHTML = Object.keys(LAYS).map(k => '<button type="button" data-l="'+k+'">'+LAYS[k]+'</button>').join('');
+  ly.onclick = e => { const b = e.target.closest('button'); if(b) applyLay(b.dataset.l, true); };
+  sc.appendChild(row('شكل العرض', ly));
   sc.appendChild(row('هيدر صورة التصدير', hd));
   try { const bi = document.getElementById('bInstall'); if(bi){ bi.style.display=''; sc.appendChild(row('تثبيت التطبيق', bi)); } } catch(e){}
   
   hd.onclick = e => { const b = e.target.closest('button'); if(b) applyHd(b.dataset.k, true); };
   let hk = null; try { hk = localStorage.getItem('rk_hd'); } catch(e){} if(C.lock||!hk) hk = C.hdr || 'b'; applyHd(hk, false);
   try { initThemes(); } catch(e){}
+  try { applyLay(document.documentElement.dataset.lay || 'a', false); } catch(e){}
   applySkin(k, false);
 }
 
@@ -1691,7 +1744,7 @@ $('#bQ').onclick = async () => {
 $('#greet').innerHTML = `رمضان كريم وكل عام وأنتم بخير<br>تقبّل الله منا ومنكم صالح الأعمال<small>${C.name}</small><div class="soc" id="soc"></div>`;
 [['wa','واتساب',v=>/^https?:/.test(v)?v:'https://wa.me/'+v.replace(/\D/g,'')],['fb','فيسبوك',v=>v],['ig','إنستجرام',v=>v],['tiktok','تيك توك',v=>v],['map','الموقع على الخريطة',v=>v]]
  .forEach(([k,l,f]) => { if(C[k]) { const a = document.createElement('a'); a.href = f(C[k]); a.target = '_blank'; a.rel = 'noopener'; a.textContent = l; $('#soc').appendChild(a); } });
-const APP_VER = '2.10.20';
+const APP_VER = '2.10.23';
 $('#title').onclick = () => { showTab('more'); const b = document.querySelector('.moresg button[data-p="1"]'); if(b) b.click(); const c = document.getElementById('citySel'); if(c){ c.scrollIntoView({block:'center'}); try{ c.focus(); }catch(e){} } };
 $('#foot').textContent = `رمضان كريم ${ar(HIJRI_YEAR)}هـ - ${C.name} · نسخة ${ar(APP_VER)}`;
 
@@ -2054,7 +2107,7 @@ $('#bInstall').onclick = async () => {
     navigator.serviceWorker.register('sw.js').then(r => { try { r.update(); } catch(e){} }).catch(() => {}); }
 })();
 
-try { const lk0 = C.look || localStorage.getItem('rk_look'); if(lk0 && LOOKS[lk0]) applyLook(lk0, false); } catch(e){}
+try { const lk0 = C.look || localStorage.getItem('rk_look') || ((C.theme && C.theme !== 'navy') ? null : 'navy'); if(lk0 && LOOKS[lk0]) applyLook(lk0, false); } catch(e){}
 
 /* ====== عرض السور المختارة ====== */
 (function(){
